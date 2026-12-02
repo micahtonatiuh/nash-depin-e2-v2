@@ -1,0 +1,5 @@
+env control (E2ref vs MixedMotiveGridWorld, 3 seeds x 5 eps x 200 random steps): PASS
+Nash training control (E2ref seed 0 vs qtables_all_seeds/seed_0): PASS (bit-exact)
+S5(success=1.0) vs E2ref, 3 seeds x 5 eps x 200 random steps: PASS
+S5 R1 move success rate: 0.699 (target 0.7) PASS
+S4 job draw frequencies: [0.6, 0.303, 0.098] (target [0.6, 0.3, 0.1]) PASS

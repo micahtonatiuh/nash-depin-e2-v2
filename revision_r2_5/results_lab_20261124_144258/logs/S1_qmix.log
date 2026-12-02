@@ -1,0 +1,10 @@
+S1    qmix      seed 11: Gini 0.3647 epGini 0.370 tasks [[193.96], [2.38]] top 0.9879 A-share 0.9879 ho 0.13 coll 4.58 R 2627 | 950s
+S1    qmix      seed 10: Gini 0.3708 epGini 0.371 tasks [[197.88], [0.02]] top 0.9999 A-share 0.9999 ho 0.04 coll 3.33 R 2668 | 950s
+S1    qmix      seed 12: Gini 0.3695 epGini 0.371 tasks [[196.05], [0.55]] top 0.9972 A-share 0.9972 ho 0.07 coll 3.45 R 2646 | 1108s
+S1    qmix      seed 13: Gini 0.3726 epGini 0.372 tasks [[197.03], [0.05]] top 0.9997 A-share 0.9997 ho 0.10 coll 4.61 R 2643 | 989s
+S1    qmix      seed 14: Gini 0.3718 epGini 0.371 tasks [[197.73], [0.06]] top 0.9997 A-share 0.9997 ho 0.10 coll 3.98 R 2658 | 950s
+S1    qmix      seed 15: Gini 0.3714 epGini 0.371 tasks [[197.82], [0.02]] top 0.9999 A-share 0.9999 ho 0.04 coll 3.60 R 2663 | 1184s
+S1    qmix      seed 16: Gini 0.3709 epGini 0.370 tasks [[197.75], [0.03]] top 0.9998 A-share 0.9998 ho 0.06 coll 3.43 R 2666 | 1015s
+S1    qmix      seed 17: Gini 0.3713 epGini 0.371 tasks [[197.33], [0.07]] top 0.9996 A-share 0.9996 ho 0.12 coll 3.57 R 2656 | 1187s
+S1    qmix      seed 18: Gini 0.3725 epGini 0.372 tasks [[197.36], [0.05]] top 0.9997 A-share 0.9997 ho 0.10 coll 3.69 R 2648 | 979s
+S1    qmix      seed 19: Gini 0.4998 epGini 0.500 tasks [[195.06], [0.0]] top 1.0 A-share 1.0 ho 0.00 coll 0.00 R 1951 | 1001s

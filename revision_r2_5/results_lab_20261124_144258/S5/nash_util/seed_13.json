@@ -1,0 +1,48 @@
+{
+ "algo": "nash_util",
+ "scenario": "S5",
+ "seed": 13,
+ "episodes": 1000,
+ "epsilon_decay": 0.995,
+ "train_last100": {
+  "gini": 0.3556,
+  "reward_per_agent": [
+   2287.7,
+   386.0
+  ],
+  "tasks_by_station": [
+   [
+    194.01
+   ],
+   [
+    3.84
+   ]
+  ],
+  "collisions": 3.11
+ },
+ "frozen": {
+  "gini": 0.3579,
+  "ep_gini_median": 0.3701,
+  "reward_per_agent_per_ep": [
+   2293.3,
+   379.9
+  ],
+  "total_reward_per_ep": 2673.1,
+  "tasks_per_ep_by_station": [
+   [
+    194.63
+   ],
+   [
+    3.29
+   ]
+  ],
+  "tasks_per_ep": 197.92,
+  "top_task_share": 0.9834,
+  "station_A_top_share": 0.9834,
+  "handovers_per_ep": 0.09,
+  "episodes_with_handover": 6,
+  "moves_per_ep": 16.6,
+  "collisions_per_ep": 3.24
+ },
+ "elapsed_s": 689.2
+}

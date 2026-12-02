@@ -1,0 +1,10 @@
+S1    nash      seed 11: Gini 0.1244 epGini 0.191 tasks [[131.48], [66.21]] top 0.6651 A-share 0.6651 ho 1.81 coll 5.81 R 2622 | 1520s
+S1    nash      seed 12: Gini 0.0970 epGini 0.183 tasks [[124.39], [73.38]] top 0.629 A-share 0.629 ho 1.71 coll 5.43 R 2629 | 1539s
+S1    nash      seed 10: Gini 0.1040 epGini 0.221 tasks [[126.34], [71.6]] top 0.6383 A-share 0.6383 ho 1.53 coll 5.52 R 2631 | 1719s
+S1    nash      seed 13: Gini 0.1331 epGini 0.197 tasks [[133.77], [63.97]] top 0.6765 A-share 0.6765 ho 2.02 coll 5.81 R 2623 | 1596s
+S1    nash      seed 14: Gini 0.0894 epGini 0.183 tasks [[122.35], [75.35]] top 0.6189 A-share 0.6189 ho 1.99 coll 5.43 R 2628 | 1908s
+S1    nash      seed 15: Gini 0.1211 epGini 0.204 tasks [[130.88], [67.1]] top 0.6611 A-share 0.6611 ho 1.46 coll 5.52 R 2634 | 1555s
+S1    nash      seed 16: Gini 0.0779 epGini 0.168 tasks [[119.37], [78.45]] top 0.6034 A-share 0.6034 ho 1.71 coll 5.96 R 2625 | 1490s
+S1    nash      seed 17: Gini 0.0890 epGini 0.187 tasks [[122.0], [75.46]] top 0.6178 A-share 0.6178 ho 1.95 coll 6.06 R 2616 | 1521s
+S1    nash      seed 18: Gini 0.3528 epGini 0.379 tasks [[190.79], [6.8]] top 0.9656 A-share 0.9656 ho 0.12 coll 7.19 R 2608 | 1624s
+S1    nash      seed 19: Gini 0.1059 epGini 0.170 tasks [[126.53], [71.03]] top 0.6405 A-share 0.6405 ho 1.92 coll 5.74 R 2621 | 2422s

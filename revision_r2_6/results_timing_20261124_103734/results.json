@@ -1,0 +1,62 @@
+{
+ "e2_solver_ms": {
+  "fast_egalitarian": {
+   "n": 37500,
+   "median": 0.8417355711571872,
+   "p95": 0.8632704091724008,
+   "max": 0.9550579125061631
+  },
+  "support_enumeration": {
+   "n": 1875,
+   "median": 25.075685931369662,
+   "p95": 25.70071214577183,
+   "max": 39.53130205627531,
+   "equilibria_per_game_median": 3.0,
+   "equilibria_per_game_max": 31
+  }
+ },
+ "e2_training_cost_fast": {
+  "solves_per_step": 2,
+  "ms_per_step": 1.6834711423143744,
+  "s_per_episode": 0.3366942284628749,
+  "min_per_run_1000_eps": 5.6115704743812485
+ },
+ "e2_execution_fast": {
+  "ms_per_decision": 0.8417355711571872,
+  "decision_rate_hz_upper_bound": 1188.021552451724
+ },
+ "scaling_br_dynamics": {
+  "2": {
+   "joint_actions": 25,
+   "starts": 3,
+   "ms_median": 1.3107164995744824,
+   "q_entries_per_robot": 15625,
+   "q_MB_per_robot_float64": 0.11920928955078125
+  },
+  "3": {
+   "joint_actions": 125,
+   "starts": 4,
+   "ms_median": 4.210143582895398,
+   "q_entries_per_robot": 1953125,
+   "q_MB_per_robot_float64": 14.901161193847656
+  },
+  "4": {
+   "joint_actions": 625,
+   "starts": 5,
+   "ms_median": 9.963063523173332,
+   "q_entries_per_robot": 244140625,
+   "q_MB_per_robot_float64": 1862.645149230957
+  },
+  "5": {
+   "joint_actions": 3125,
+   "starts": 6,
+   "ms_median": 21.336166479159147,
+   "q_entries_per_robot": 30517578125,
+   "q_MB_per_robot_float64": 232830.64365386963
+  }
+ },
+ "marl_forward_ms": {
+  "median": 0.013486016541719437,
+  "p95": 0.014242815086618066
+ }
+}

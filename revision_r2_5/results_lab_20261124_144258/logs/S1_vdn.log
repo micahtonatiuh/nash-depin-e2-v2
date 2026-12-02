@@ -1,0 +1,10 @@
+S1    vdn       seed 11: Gini 0.5000 epGini 0.500 tasks [[195.69], [0.0]] top 1.0 A-share 1.0 ho 0.00 coll 0.00 R 1957 | 721s
+S1    vdn       seed 12: Gini 0.3980 epGini 0.394 tasks [[195.86], [1.33]] top 0.9933 A-share 0.9933 ho 0.07 coll 3.91 R 2444 | 740s
+S1    vdn       seed 10: Gini 0.3710 epGini 0.371 tasks [[197.92], [0.01]] top 0.9999 A-share 0.9999 ho 0.02 coll 3.38 R 2668 | 740s
+S1    vdn       seed 13: Gini 0.4986 epGini 0.500 tasks [[195.76], [0.02]] top 0.9999 A-share 0.9999 ho 0.01 coll 0.04 R 1963 | 677s
+S1    vdn       seed 14: Gini 0.5000 epGini 0.500 tasks [[195.51], [0.0]] top 1.0 A-share 1.0 ho 0.00 coll 0.00 R 1955 | 643s
+S1    vdn       seed 15: Gini 0.3722 epGini 0.371 tasks [[197.72], [0.05]] top 0.9997 A-share 0.9997 ho 0.10 coll 3.42 R 2656 | 664s
+S1    vdn       seed 16: Gini 0.3636 epGini 0.370 tasks [[195.61], [2.19]] top 0.9889 A-share 0.9889 ho 0.04 coll 3.77 R 2660 | 643s
+S1    vdn       seed 17: Gini 0.3665 epGini 0.372 tasks [[194.47], [3.05]] top 0.9846 A-share 0.9846 ho 0.19 coll 6.94 R 2612 | 625s
+S1    vdn       seed 18: Gini 0.3715 epGini 0.371 tasks [[197.31], [0.05]] top 0.9997 A-share 0.9997 ho 0.10 coll 3.67 R 2655 | 639s
+S1    vdn       seed 19: Gini 0.3715 epGini 0.371 tasks [[197.47], [0.04]] top 0.9998 A-share 0.9998 ho 0.08 coll 3.59 R 2657 | 679s

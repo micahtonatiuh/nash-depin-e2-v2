@@ -1,0 +1,10 @@
+S3    nash_util seed 10: Gini 0.0033 epGini 0.000 tasks [[0.47, 0.0, 0.0], [0.0, 0.0, 0.0]] top 1.0 A-share 1.0 ho 0.00 coll 3.50 R 708 | 997s
+S3    nash_util seed 11: Gini 0.0065 epGini 0.007 tasks [[0.7, 0.03, 0.0], [0.31, 0.57, 0.78]] top 0.6946 A-share 0.6931 ho 0.47 coll 3.71 R 719 | 1043s
+S3    nash_util seed 12: Gini 0.0007 epGini 0.007 tasks [[1.08, 0.02, 0.02], [0.0, 0.02, 1.2]] top 0.5214 A-share 1.0 ho 0.81 coll 3.44 R 727 | 1006s
+S3    nash_util seed 13: Gini 0.0056 epGini 0.007 tasks [[0.77, 0.0, 0.04], [0.0, 0.92, 0.69]] top 0.6653 A-share 1.0 ho 0.59 coll 3.92 R 717 | 1010s
+S3    nash_util seed 14: Gini 0.0014 epGini 0.006 tasks [[1.04, 0.0, 0.0], [0.0, 0.83, 0.0]] top 0.5561 A-share 1.0 ho 0.74 coll 0.37 R 749 | 1102s
+S3    nash_util seed 15: Gini 0.0032 epGini 0.000 tasks [[0.48, 0.0, 0.0], [0.0, 0.0, 0.03]] top 0.9412 A-share 1.0 ho 0.03 coll 5.20 R 698 | 1282s
+S3    nash_util seed 16: Gini 0.0037 epGini 0.000 tasks [[0.54, 0.0, 0.0], [0.0, 0.01, 0.0]] top 0.9818 A-share 1.0 ho 0.01 coll 2.76 R 715 | 1190s
+S3    nash_util seed 17: Gini 0.0044 epGini 0.007 tasks [[1.32, 0.02, 0.0], [0.0, 1.25, 0.72]] top 0.5952 A-share 1.0 ho 1.27 coll 3.90 R 721 | 1001s
+S3    nash_util seed 18: Gini 0.0001 epGini 0.007 tasks [[0.72, 0.0, 0.0], [0.0, 0.74, 0.0]] top 0.5068 A-share 1.0 ho 0.40 coll 3.96 R 709 | 1023s
+S3    nash_util seed 19: Gini 0.0062 epGini 0.007 tasks [[0.41, 0.57, 0.0], [0.0, 0.1, 0.0]] top 0.9074 A-share 1.0 ho 0.04 coll 3.96 R 706 | 1077s

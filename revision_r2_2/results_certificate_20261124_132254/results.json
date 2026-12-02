@@ -1,0 +1,1122 @@
+[
+ {
+  "seed": 0,
+  "delta": 235.19521804977703,
+  "eps_stage": 0.39788586849357443,
+  "entries_never_updated_on_path_frac": 0.18343750000000003,
+  "entries_never_updated_all_frac": 0.42966666666666664,
+  "delta_updated_on_path": 231.79311577173686,
+  "delta_onpolicy_wmean": 1.6729632385472668,
+  "bound": 9415.766439360945,
+  "sigma": {
+   "V_start": [
+    227.07511522537877,
+    29.160966957174214
+   ],
+   "value_gini_start": 0.38619492341285966,
+   "exploit_start": [
+    1.1427440399988313,
+    1.175761721783683
+   ],
+   "exploit_start_rel": [
+    0.0050324494556113035,
+    0.040319709682823834
+   ],
+   "exploit_any_state": [
+    229.70340679543466,
+    192.73201468102982
+   ],
+   "v_err_on_path_max": 96.00831146624338,
+   "v_err_on_path_wmean": 0.1764043363928872,
+   "v_err_off_path_max": 230.81813274578542,
+   "on_path_states": 35
+  },
+  "pi_eps": {
+   "V_start": [
+    201.82442130806146,
+    44.8713193254016
+   ],
+   "value_gini_start": 0.31811068480476623,
+   "exploit_start": [
+    0.9473535102146116,
+    1.9991388247527198
+   ],
+   "exploit_start_rel": [
+    0.004693948849572504,
+    0.044552708830671924
+   ],
+   "exploit_any_state": [
+    162.17474957588496,
+    164.55722522526273
+   ],
+   "v_err_on_path_max": 194.1697530299009,
+   "v_err_on_path_wmean": 31.226425044452796,
+   "v_err_off_path_max": 200.35171685457013,
+   "on_path_states": 128
+  }
+ },
+ {
+  "seed": 1,
+  "delta": 232.8795517252751,
+  "eps_stage": 0.3854246415179716,
+  "entries_never_updated_on_path_frac": 0.1803703703703704,
+  "entries_never_updated_all_frac": 0.45966666666666667,
+  "delta_updated_on_path": 231.43202587279248,
+  "delta_onpolicy_wmean": 1.294841745113585,
+  "bound": 9322.890561841356,
+  "sigma": {
+   "V_start": [
+    227.05103016760947,
+    29.149959486258762
+   ],
+   "value_gini_start": 0.3862222994312362,
+   "exploit_start": [
+    1.1701642585576622,
+    1.2457653588975042
+   ],
+   "exploit_start_rel": [
+    0.005153750052108747,
+    0.04273643534512477
+   ],
+   "exploit_any_state": [
+    220.22971157060923,
+    187.20577229861095
+   ],
+   "v_err_on_path_max": 99.03699040562894,
+   "v_err_on_path_wmean": 0.14750713144166927,
+   "v_err_off_path_max": 228.86896955642982,
+   "on_path_states": 32
+  },
+  "pi_eps": {
+   "V_start": [
+    198.8834220426296,
+    47.102862364252324
+   ],
+   "value_gini_start": 0.30851427355868244,
+   "exploit_start": [
+    6.53000865391931,
+    2.321835179620656
+   ],
+   "exploit_start_rel": [
+    0.03283334823412098,
+    0.04929286805684152
+   ],
+   "exploit_any_state": [
+    158.36474293279386,
+    168.2251975855613
+   ],
+   "v_err_on_path_max": 188.09483360623602,
+   "v_err_on_path_wmean": 31.790032376365723,
+   "v_err_off_path_max": 214.2613958583588,
+   "on_path_states": 108
+  }
+ },
+ {
+  "seed": 2,
+  "delta": 235.01409356114863,
+  "eps_stage": 0.39154156735520473,
+  "entries_never_updated_on_path_frac": 0.16114285714285714,
+  "entries_never_updated_all_frac": 0.4609333333333333,
+  "delta_updated_on_path": 230.51866773765033,
+  "delta_onpolicy_wmean": 1.5066073128458037,
+  "bound": 9408.39457379304,
+  "sigma": {
+   "V_start": [
+    227.04936042315288,
+    29.142327828417038
+   ],
+   "value_gini_start": 0.3862479574286561,
+   "exploit_start": [
+    1.1664065774762378,
+    1.3121234865299627
+   ],
+   "exploit_start_rel": [
+    0.005137237890925571,
+    0.045024662897742
+   ],
+   "exploit_any_state": [
+    199.72712401287936,
+    187.0306447145033
+   ],
+   "v_err_on_path_max": 81.45613725878718,
+   "v_err_on_path_wmean": 0.14892711529094121,
+   "v_err_off_path_max": 225.833920660683,
+   "on_path_states": 33
+  },
+  "pi_eps": {
+   "V_start": [
+    199.1372540794914,
+    46.92041308490262
+   ],
+   "value_gini_start": 0.30931131459701866,
+   "exploit_start": [
+    3.5128392849612453,
+    4.658098582115215
+   ],
+   "exploit_start_rel": [
+    0.01764029187406086,
+    0.09927658935326023
+   ],
+   "exploit_any_state": [
+    155.12993352690543,
+    167.41427878470944
+   ],
+   "v_err_on_path_max": 188.42351295969777,
+   "v_err_on_path_wmean": 31.738151769586096,
+   "v_err_off_path_max": 216.25317854604978,
+   "on_path_states": 105
+  }
+ },
+ {
+  "seed": 3,
+  "delta": 232.46311551583833,
+  "eps_stage": 0.39540710805914614,
+  "entries_never_updated_on_path_frac": 0.1744,
+  "entries_never_updated_all_frac": 0.44666666666666666,
+  "delta_updated_on_path": 231.75489895102788,
+  "delta_onpolicy_wmean": 1.4720492624656016,
+  "bound": 9306.432762794708,
+  "sigma": {
+   "V_start": [
+    227.05528136307194,
+    29.144780297094965
+   ],
+   "value_gini_start": 0.3862421027214519,
+   "exploit_start": [
+    1.1611563094032533,
+    1.2142328992499145
+   ],
+   "exploit_start_rel": [
+    0.0051139806237165235,
+    0.04166210507927364
+   ],
+   "exploit_any_state": [
+    199.44029066046863,
+    187.5374066746894
+   ],
+   "v_err_on_path_max": 128.54620538347785,
+   "v_err_on_path_wmean": 0.1505301358777671,
+   "v_err_off_path_max": 227.74417459168475,
+   "on_path_states": 29
+  },
+  "pi_eps": {
+   "V_start": [
+    199.08991991420942,
+    46.93719471391967
+   ],
+   "value_gini_start": 0.3092194237010607,
+   "exploit_start": [
+    8.322442247727537,
+    1.8034893155885356
+   ],
+   "exploit_start_rel": [
+    0.04180242902962537,
+    0.038423457698755346
+   ],
+   "exploit_any_state": [
+    153.82221715942887,
+    168.04041046259212
+   ],
+   "v_err_on_path_max": 184.4874812105627,
+   "v_err_on_path_wmean": 31.76437211323175,
+   "v_err_off_path_max": 214.20212271658247,
+   "on_path_states": 100
+  }
+ },
+ {
+  "seed": 4,
+  "delta": 235.01170134824076,
+  "eps_stage": 0.3942390016744355,
+  "entries_never_updated_on_path_frac": 0.1812612612612613,
+  "entries_never_updated_all_frac": 0.45886666666666664,
+  "delta_updated_on_path": 231.8540160781068,
+  "delta_onpolicy_wmean": 1.7038306575476523,
+  "bound": 9408.352833963112,
+  "sigma": {
+   "V_start": [
+    227.0266554216721,
+    29.125690744130992
+   ],
+   "value_gini_start": 0.38629543636786196,
+   "exploit_start": [
+    1.1728754838992757,
+    1.2396417033825813
+   ],
+   "exploit_start_rel": [
+    0.0051662457067907465,
+    0.042561795847962054
+   ],
+   "exploit_any_state": [
+    183.44488630959415,
+    188.0171981546503
+   ],
+   "v_err_on_path_max": 99.64116159417901,
+   "v_err_on_path_wmean": 0.2068080628295795,
+   "v_err_off_path_max": 227.20198380832997,
+   "on_path_states": 35
+  },
+  "pi_eps": {
+   "V_start": [
+    199.12456050673393,
+    46.78486775741398
+   ],
+   "value_gini_start": 0.3097475640211762,
+   "exploit_start": [
+    3.579925098433108,
+    2.243445039388554
+   ],
+   "exploit_start_rel": [
+    0.017978320149573127,
+    0.047952364662461534
+   ],
+   "exploit_any_state": [
+    149.58917120678763,
+    167.87946233930688
+   ],
+   "v_err_on_path_max": 191.33171629586263,
+   "v_err_on_path_wmean": 31.71156054872192,
+   "v_err_off_path_max": 215.16389809243816,
+   "on_path_states": 111
+  }
+ },
+ {
+  "seed": 5,
+  "delta": 235.15459123629304,
+  "eps_stage": 0.39807196783280574,
+  "entries_never_updated_on_path_frac": 0.16038461538461535,
+  "entries_never_updated_all_frac": 0.46073333333333333,
+  "delta_updated_on_path": 232.12702022823188,
+  "delta_onpolicy_wmean": 1.2593112575880854,
+  "bound": 9414.14508880837,
+  "sigma": {
+   "V_start": [
+    227.1229500272007,
+    27.29364948651203
+   ],
+   "value_gini_start": 0.3927206418972637,
+   "exploit_start": [
+    0.1716189389275371,
+    2.158325447331457
+   ],
+   "exploit_start_rel": [
+    0.0007556213007403421,
+    0.07907793526835089
+   ],
+   "exploit_any_state": [
+    220.44290862819827,
+    202.74613048107614
+   ],
+   "v_err_on_path_max": 52.096411635125435,
+   "v_err_on_path_wmean": 0.12700474370132445,
+   "v_err_off_path_max": 228.30896035028104,
+   "on_path_states": 30
+  },
+  "pi_eps": {
+   "V_start": [
+    219.5165173313316,
+    26.16578334098942
+   ],
+   "value_gini_start": 0.39349748325628037,
+   "exploit_start": [
+    0.96775842526867,
+    19.47019997616534
+   ],
+   "exploit_start_rel": [
+    0.004408590465235764,
+    0.7441091949142885
+   ],
+   "exploit_any_state": [
+    173.56932329004783,
+    158.83547272209375
+   ],
+   "v_err_on_path_max": 201.27895322287574,
+   "v_err_on_path_wmean": 8.420885238698041,
+   "v_err_off_path_max": 216.87027231493644,
+   "on_path_states": 104
+  }
+ },
+ {
+  "seed": 6,
+  "delta": 235.20913132876632,
+  "eps_stage": 0.39204325960477604,
+  "entries_never_updated_on_path_frac": 0.13347826086956527,
+  "entries_never_updated_all_frac": 0.4620666666666666,
+  "delta_updated_on_path": 231.83359698576282,
+  "delta_onpolicy_wmean": 1.2902528851548956,
+  "bound": 9416.20611834274,
+  "sigma": {
+   "V_start": [
+    227.11688494700965,
+    27.27617690848461
+   ],
+   "value_gini_start": 0.3927793992904625,
+   "exploit_start": [
+    0.1611615872604375,
+    3.061600797351357
+   ],
+   "exploit_start_rel": [
+    0.0007095975594154496,
+    0.11224449847291487
+   ],
+   "exploit_any_state": [
+    214.81538923803683,
+    212.5608268372746
+   ],
+   "v_err_on_path_max": 42.77418757216017,
+   "v_err_on_path_wmean": 0.18209474690766092,
+   "v_err_off_path_max": 229.9559126190938,
+   "on_path_states": 27
+  },
+  "pi_eps": {
+   "V_start": [
+    219.4473596801668,
+    26.11303980976839
+   ],
+   "value_gini_start": 0.39365940166244645,
+   "exploit_start": [
+    0.3119547006309915,
+    19.9376225282577
+   ],
+   "exploit_start_rel": [
+    0.0014215468396869726,
+    0.7635121254936936
+   ],
+   "exploit_any_state": [
+    174.93496722390933,
+    162.43825812575145
+   ],
+   "v_err_on_path_max": 212.54399052846705,
+   "v_err_on_path_wmean": 8.353879857205035,
+   "v_err_off_path_max": 218.26370201151207,
+   "on_path_states": 92
+  }
+ },
+ {
+  "seed": 7,
+  "delta": 235.0466473029408,
+  "eps_stage": 3.620217311374873,
+  "entries_never_updated_on_path_frac": 0.14693069306930695,
+  "entries_never_updated_all_frac": 0.4905333333333334,
+  "delta_updated_on_path": 232.72945083394714,
+  "delta_onpolicy_wmean": 1.2870509657987066,
+  "bound": 9474.270238345121,
+  "sigma": {
+   "V_start": [
+    227.07922763621292,
+    29.15872432037796
+   ],
+   "value_gini_start": 0.38620450601588585,
+   "exploit_start": [
+    1.1340578715383742,
+    1.177773803099285
+   ],
+   "exploit_start_rel": [
+    0.004994106609148617,
+    0.040391815161686696
+   ],
+   "exploit_any_state": [
+    205.62842755094772,
+    214.30654472855474
+   ],
+   "v_err_on_path_max": 81.8812032841746,
+   "v_err_on_path_wmean": 0.12925077202014532,
+   "v_err_off_path_max": 230.45766382143273,
+   "on_path_states": 28
+  },
+  "pi_eps": {
+   "V_start": [
+    201.87130429912992,
+    44.994332681028496
+   ],
+   "value_gini_start": 0.3177375627023989,
+   "exploit_start": [
+    0.8922639518928293,
+    1.0318358927457538
+   ],
+   "exploit_start_rel": [
+    0.004419964268773365,
+    0.02293257464357993
+   ],
+   "exploit_any_state": [
+    154.34547226334945,
+    152.9149340366283
+   ],
+   "v_err_on_path_max": 190.8788323285421,
+   "v_err_on_path_wmean": 31.261927966051708,
+   "v_err_off_path_max": 200.42430425075892,
+   "on_path_states": 101
+  }
+ },
+ {
+  "seed": 8,
+  "delta": 233.28836187561532,
+  "eps_stage": 0.503227765503766,
+  "entries_never_updated_on_path_frac": 0.1623762376237624,
+  "entries_never_updated_all_frac": 0.48619999999999997,
+  "delta_updated_on_path": 233.0576392573103,
+  "delta_onpolicy_wmean": 1.421066804272946,
+  "bound": 9341.59903033468,
+  "sigma": {
+   "V_start": [
+    227.09677434174506,
+    27.278111331382846
+   ],
+   "value_gini_start": 0.3927641333019202,
+   "exploit_start": [
+    0.18101347060840567,
+    3.0400708226097812
+   ],
+   "exploit_start_rel": [
+    0.0007970763615339104,
+    0.11144726208050368
+   ],
+   "exploit_any_state": [
+    186.8103449779773,
+    193.84138097915775
+   ],
+   "v_err_on_path_max": 69.76999086990716,
+   "v_err_on_path_wmean": 0.13525938134688506,
+   "v_err_off_path_max": 230.9551201387453,
+   "on_path_states": 32
+  },
+  "pi_eps": {
+   "V_start": [
+    219.26160262235098,
+    26.3834270291276
+   ],
+   "value_gini_start": 0.392595315009791,
+   "exploit_start": [
+    0.5608108909806333,
+    21.752917033055997
+   ],
+   "exploit_start_rel": [
+    0.0025577250383714274,
+    0.8244917162975277
+   ],
+   "exploit_any_state": [
+    170.34937932828885,
+    174.86603185949963
+   ],
+   "v_err_on_path_max": 215.72959186078577,
+   "v_err_on_path_wmean": 8.506401451706749,
+   "v_err_off_path_max": 221.76699999391516,
+   "on_path_states": 101
+  }
+ },
+ {
+  "seed": 9,
+  "delta": 235.65757270461964,
+  "eps_stage": 0.5570429608432903,
+  "entries_never_updated_on_path_frac": 0.1872131147540984,
+  "entries_never_updated_all_frac": 0.4434666666666667,
+  "delta_updated_on_path": 233.65501951110838,
+  "delta_onpolicy_wmean": 1.4973789941300109,
+  "bound": 9437.443767401643,
+  "sigma": {
+   "V_start": [
+    227.48518743811894,
+    29.549470198525825
+   ],
+   "value_gini_start": 0.3850370200259211,
+   "exploit_start": [
+    1.1264569223909575,
+    0.7894026926503237
+   ],
+   "exploit_start_rel": [
+    0.004951781410811106,
+    0.026714614080955865
+   ],
+   "exploit_any_state": [
+    216.4512990175472,
+    195.3976601883046
+   ],
+   "v_err_on_path_max": 83.23013813998969,
+   "v_err_on_path_wmean": 0.13856948883907344,
+   "v_err_off_path_max": 232.3551078050964,
+   "on_path_states": 26
+  },
+  "pi_eps": {
+   "V_start": [
+    202.2255835233618,
+    45.07170039869229
+   ],
+   "value_gini_start": 0.31774284098931516,
+   "exploit_start": [
+    0.9326770374190971,
+    1.0948879068630433
+   ],
+   "exploit_start_rel": [
+    0.004612062535160647,
+    0.024292136688386628
+   ],
+   "exploit_any_state": [
+    156.10535036112785,
+    159.88887441573362
+   ],
+   "v_err_on_path_max": 195.79466019117547,
+   "v_err_on_path_wmean": 31.216333615042345,
+   "v_err_off_path_max": 201.54260944865104,
+   "on_path_states": 122
+  }
+ },
+ {
+  "seed": 10,
+  "delta": 234.98847290336005,
+  "eps_stage": 2.817120761863343,
+  "entries_never_updated_on_path_frac": 0.16103448275862065,
+  "entries_never_updated_all_frac": 0.4205333333333333,
+  "delta_updated_on_path": 233.1175784383647,
+  "delta_onpolicy_wmean": 1.7018517865789091,
+  "bound": 9455.88133137166,
+  "sigma": {
+   "V_start": [
+    227.0501327957865,
+    29.148881089455042
+   ],
+   "value_gini_start": 0.38622563120983905,
+   "exploit_start": [
+    1.1706212955812418,
+    1.1680044944568202
+   ],
+   "exploit_start_rel": [
+    0.005155783355714319,
+    0.040070302900215266
+   ],
+   "exploit_any_state": [
+    191.15719249185452,
+    191.0308660044987
+   ],
+   "v_err_on_path_max": 169.13107637010302,
+   "v_err_on_path_wmean": 0.2003970248222532,
+   "v_err_off_path_max": 228.11748089728158,
+   "on_path_states": 29
+  },
+  "pi_eps": {
+   "V_start": [
+    199.01588702759398,
+    46.96368054660331
+   ],
+   "value_gini_start": 0.3090748715035561,
+   "exploit_start": [
+    3.666447651890252,
+    1.0875468378601525
+   ],
+   "exploit_start_rel": [
+    0.018422889281104936,
+    0.023157189240757034
+   ],
+   "exploit_any_state": [
+    153.6844044100468,
+    174.6035478611841
+   ],
+   "v_err_on_path_max": 192.33472578455365,
+   "v_err_on_path_wmean": 31.826145028186698,
+   "v_err_off_path_max": 214.61414279581416,
+   "on_path_states": 116
+  }
+ },
+ {
+  "seed": 11,
+  "delta": 235.04928485556078,
+  "eps_stage": 0.41027734468556787,
+  "entries_never_updated_on_path_frac": 0.172093023255814,
+  "entries_never_updated_all_frac": 0.4511333333333334,
+  "delta_updated_on_path": 232.23457385632278,
+  "delta_onpolicy_wmean": 1.2955666142649764,
+  "bound": 9410.176941116133,
+  "sigma": {
+   "V_start": [
+    227.08379569893867,
+    29.155426053204085
+   ],
+   "value_gini_start": 0.3862179417583238,
+   "exploit_start": [
+    1.1289395215228524,
+    1.181057224656076
+   ],
+   "exploit_start_rel": [
+    0.004971466669597018,
+    0.040509002423796917
+   ],
+   "exploit_any_state": [
+    192.2165811631121,
+    190.3465406882956
+   ],
+   "v_err_on_path_max": 46.41494557724258,
+   "v_err_on_path_wmean": 0.12882637466979913,
+   "v_err_off_path_max": 231.32664314817328,
+   "on_path_states": 25
+  },
+  "pi_eps": {
+   "V_start": [
+    201.77087950540846,
+    44.882359466351936
+   ],
+   "value_gini_start": 0.31803458307113264,
+   "exploit_start": [
+    0.9673072850208655,
+    1.2317637159487447
+   ],
+   "exploit_start_rel": [
+    0.004794087667120155,
+    0.027444272774299918
+   ],
+   "exploit_any_state": [
+    153.44277636504532,
+    161.27328223817767
+   ],
+   "v_err_on_path_max": 192.51041130684592,
+   "v_err_on_path_wmean": 31.242769415502803,
+   "v_err_off_path_max": 200.8924792497822,
+   "on_path_states": 129
+  }
+ },
+ {
+  "seed": 12,
+  "delta": 232.95773677929316,
+  "eps_stage": 0.3939313840834586,
+  "entries_never_updated_on_path_frac": 0.16589473684210532,
+  "entries_never_updated_all_frac": 0.42846666666666666,
+  "delta_updated_on_path": 231.29318211988993,
+  "delta_onpolicy_wmean": 1.4882576036199848,
+  "bound": 9326.188098853387,
+  "sigma": {
+   "V_start": [
+    227.0553502128115,
+    29.14833480561708
+   ],
+   "value_gini_start": 0.38622983778113706,
+   "exploit_start": [
+    1.1639993611807995,
+    1.1691674728666364
+   ],
+   "exploit_start_rel": [
+    0.005126500477041484,
+    0.04011095250083823
+   ],
+   "exploit_any_state": [
+    192.14949316476753,
+    189.44042316631703
+   ],
+   "v_err_on_path_max": 94.38521646828639,
+   "v_err_on_path_wmean": 0.1659841963781548,
+   "v_err_off_path_max": 230.49492210573555,
+   "on_path_states": 32
+  },
+  "pi_eps": {
+   "V_start": [
+    199.08895510837843,
+    47.04948664346326
+   ],
+   "value_gini_start": 0.3088494982392923,
+   "exploit_start": [
+    12.73621120324006,
+    0.9852899794754748
+   ],
+   "exploit_start_rel": [
+    0.06397246495320057,
+    0.02094156705559644
+   ],
+   "exploit_any_state": [
+    165.956625286268,
+    169.91838594356858
+   ],
+   "v_err_on_path_max": 193.35368387552714,
+   "v_err_on_path_wmean": 31.760433060580603,
+   "v_err_off_path_max": 211.47825028006915,
+   "on_path_states": 95
+  }
+ },
+ {
+  "seed": 13,
+  "delta": 233.31452443498384,
+  "eps_stage": 0.40352376077328245,
+  "entries_never_updated_on_path_frac": 0.16557377049180333,
+  "entries_never_updated_all_frac": 0.43166666666666664,
+  "delta_updated_on_path": 230.649481282154,
+  "delta_onpolicy_wmean": 1.5144114144066414,
+  "bound": 9340.651452614811,
+  "sigma": {
+   "V_start": [
+    227.06878402529625,
+    29.16023962849632
+   ],
+   "value_gini_start": 0.38619462692916245,
+   "exploit_start": [
+    1.1474113217906279,
+    117.4504292596657
+   ],
+   "exploit_start_rel": [
+    0.0050531442563360104,
+    4.027759399648053
+   ],
+   "exploit_any_state": [
+    184.7274816465701,
+    195.0577460473969
+   ],
+   "v_err_on_path_max": 83.48684661372621,
+   "v_err_on_path_wmean": 0.15129485151104188,
+   "v_err_off_path_max": 230.4979240787976,
+   "on_path_states": 34
+  },
+  "pi_eps": {
+   "V_start": [
+    201.85181889851762,
+    44.8943500336969
+   ],
+   "value_gini_start": 0.3180545204491902,
+   "exploit_start": [
+    0.9488620426101306,
+    78.51826755948571
+   ],
+   "exploit_start_rel": [
+    0.00470078519870647,
+    1.7489565502240547
+   ],
+   "exploit_any_state": [
+    155.78984824384133,
+    165.0913710627285
+   ],
+   "v_err_on_path_max": 196.5684796540857,
+   "v_err_on_path_wmean": 31.262467130230345,
+   "v_err_off_path_max": 202.34679005071231,
+   "on_path_states": 122
+  }
+ },
+ {
+  "seed": 14,
+  "delta": 235.179682732564,
+  "eps_stage": 0.4009106742371955,
+  "entries_never_updated_on_path_frac": 0.1557142857142857,
+  "entries_never_updated_all_frac": 0.43979999999999997,
+  "delta_updated_on_path": 233.76061234469663,
+  "delta_onpolicy_wmean": 1.417815434651503,
+  "bound": 9415.205522787295,
+  "sigma": {
+   "V_start": [
+    227.10692594051702,
+    27.27903660574751
+   ],
+   "value_gini_start": 0.3927651654489923,
+   "exploit_start": [
+    0.17355340261414653,
+    2.172924949557128
+   ],
+   "exploit_start_rel": [
+    0.0007641924696722062,
+    0.07965548714060186
+   ],
+   "exploit_any_state": [
+    182.63774935519882,
+    194.2011060171821
+   ],
+   "v_err_on_path_max": 94.97939904003118,
+   "v_err_on_path_wmean": 0.14748374329306493,
+   "v_err_off_path_max": 227.83069508430114,
+   "on_path_states": 31
+  },
+  "pi_eps": {
+   "V_start": [
+    219.5062093423676,
+    26.195514470599832
+   ],
+   "value_gini_start": 0.39338489749245587,
+   "exploit_start": [
+    0.9599877803244397,
+    19.400592869243027
+   ],
+   "exploit_start_rel": [
+    0.0043733969221213705,
+    0.7406074383848048
+   ],
+   "exploit_any_state": [
+    175.4657477701001,
+    157.84109144599776
+   ],
+   "v_err_on_path_max": 215.11806939870468,
+   "v_err_on_path_wmean": 8.434460387358481,
+   "v_err_off_path_max": 219.41709335060074,
+   "on_path_states": 112
+  }
+ },
+ {
+  "seed": 15,
+  "delta": 235.04910409507917,
+  "eps_stage": 0.3994415914696958,
+  "entries_never_updated_on_path_frac": 0.13735849056603777,
+  "entries_never_updated_all_frac": 0.4479333333333333,
+  "delta_updated_on_path": 233.95107761101008,
+  "delta_onpolicy_wmean": 1.394038661849439,
+  "bound": 9409.952995632553,
+  "sigma": {
+   "V_start": [
+    227.0765608369313,
+    29.158210052780404
+   ],
+   "value_gini_start": 0.3862051003010413,
+   "exploit_start": [
+    1.1371815439078148,
+    1.2271608501420452
+   ],
+   "exploit_start_rel": [
+    0.005007921291904936,
+    0.04208628883325533
+   ],
+   "exploit_any_state": [
+    201.0921063052064,
+    205.01044353039111
+   ],
+   "v_err_on_path_max": 76.24144642913805,
+   "v_err_on_path_wmean": 0.14102603634530284,
+   "v_err_off_path_max": 228.98984711017857,
+   "on_path_states": 29
+  },
+  "pi_eps": {
+   "V_start": [
+    201.82894351930992,
+    44.96082138211722
+   ],
+   "value_gini_start": 0.31781731750473735,
+   "exploit_start": [
+    0.936926674488376,
+    2.0736176910843582
+   ],
+   "exploit_start_rel": [
+    0.004642181929663303,
+    0.04612054734189358
+   ],
+   "exploit_any_state": [
+    158.29242599018926,
+    157.35413976743004
+   ],
+   "v_err_on_path_max": 193.7979241663594,
+   "v_err_on_path_wmean": 31.22443565650767,
+   "v_err_off_path_max": 200.5233172270223,
+   "on_path_states": 106
+  }
+ },
+ {
+  "seed": 16,
+  "delta": 235.1454459886829,
+  "eps_stage": 0.3994277046825232,
+  "entries_never_updated_on_path_frac": 0.16339622641509433,
+  "entries_never_updated_all_frac": 0.4519333333333333,
+  "delta_updated_on_path": 230.41609736566775,
+  "delta_onpolicy_wmean": 1.4521489206880391,
+  "bound": 9413.806393640958,
+  "sigma": {
+   "V_start": [
+    227.10431188159535,
+    27.272468258324952
+   ],
+   "value_gini_start": 0.3927871158549782,
+   "exploit_start": [
+    0.1688509085068972,
+    3.0676380028095735
+   ],
+   "exploit_start_rel": [
+    0.0007434949477970743,
+    0.11248112835819961
+   ],
+   "exploit_any_state": [
+    184.7352772641612,
+    191.44901125122607
+   ],
+   "v_err_on_path_max": 78.04325016660749,
+   "v_err_on_path_wmean": 0.14855430820923496,
+   "v_err_off_path_max": 229.99016950854434,
+   "on_path_states": 30
+  },
+  "pi_eps": {
+   "V_start": [
+    219.49683480292498,
+    26.21578095518833
+   ],
+   "value_gini_start": 0.3933071430854168,
+   "exploit_start": [
+    0.3402976616299611,
+    19.9582784018749
+   ],
+   "exploit_start_rel": [
+    0.0015503533886285742,
+    0.7613077953310021
+   ],
+   "exploit_any_state": [
+    169.9922665088772,
+    154.05621965603694
+   ],
+   "v_err_on_path_max": 216.95621607239895,
+   "v_err_on_path_wmean": 8.41177646501635,
+   "v_err_off_path_max": 218.60779238252036,
+   "on_path_states": 106
+  }
+ },
+ {
+  "seed": 17,
+  "delta": 235.2581398750533,
+  "eps_stage": 0.4043163155290017,
+  "entries_never_updated_on_path_frac": 0.1537614678899083,
+  "entries_never_updated_all_frac": 0.45086666666666664,
+  "delta_updated_on_path": 232.07153291087255,
+  "delta_onpolicy_wmean": 1.394312972527326,
+  "bound": 9418.411921312703,
+  "sigma": {
+   "V_start": [
+    227.11411459596883,
+    27.293811908725957
+   ],
+   "value_gini_start": 0.39271634620935336,
+   "exploit_start": [
+    0.1808820284848025,
+    3.045933491208519
+   ],
+   "exploit_start_rel": [
+    0.000796436755181807,
+    0.11159795126435675
+   ],
+   "exploit_any_state": [
+    199.34463059118033,
+    195.23917229258942
+   ],
+   "v_err_on_path_max": 89.53965766180593,
+   "v_err_on_path_wmean": 0.1371409604237203,
+   "v_err_off_path_max": 229.03189790753393,
+   "on_path_states": 33
+  },
+  "pi_eps": {
+   "V_start": [
+    219.36677739367042,
+    26.2417548060034
+   ],
+   "value_gini_start": 0.3931561759236056,
+   "exploit_start": [
+    0.4456501749223776,
+    21.630351147150627
+   ],
+   "exploit_start_rel": [
+    0.0020315299345562447,
+    0.824272283124991
+   ],
+   "exploit_any_state": [
+    174.61966937862852,
+    161.76928008586628
+   ],
+   "v_err_on_path_max": 207.845205239992,
+   "v_err_on_path_wmean": 8.445751084006472,
+   "v_err_off_path_max": 217.83759235650484,
+   "on_path_states": 109
+  }
+ },
+ {
+  "seed": 18,
+  "delta": 235.1867044780724,
+  "eps_stage": 0.39206820218984717,
+  "entries_never_updated_on_path_frac": 0.17000000000000004,
+  "entries_never_updated_all_frac": 0.4441333333333334,
+  "delta_updated_on_path": 232.27224505202946,
+  "delta_onpolicy_wmean": 1.3428474342710717,
+  "bound": 9415.309543166684,
+  "sigma": {
+   "V_start": [
+    227.10140256138402,
+    27.27409836842497
+   ],
+   "value_gini_start": 0.392780168417434,
+   "exploit_start": [
+    0.17308751764338126,
+    3.0638839273559277
+   ],
+   "exploit_start_rel": [
+    0.000762159615445778,
+    0.11233676310645578
+   ],
+   "exploit_any_state": [
+    207.9702937881249,
+    196.305748164591
+   ],
+   "v_err_on_path_max": 100.24982218680239,
+   "v_err_on_path_wmean": 0.14000936572566086,
+   "v_err_off_path_max": 230.6165440238398,
+   "on_path_states": 31
+  },
+  "pi_eps": {
+   "V_start": [
+    219.50365764880024,
+    26.19905660403878
+   ],
+   "value_gini_start": 0.3933709109249856,
+   "exploit_start": [
+    0.2749803083220286,
+    19.87704703574242
+   ],
+   "exploit_start_rel": [
+    0.0012527367938532917,
+    0.7586932360258433
+   ],
+   "exploit_any_state": [
+    173.372022930209,
+    153.2067454160789
+   ],
+   "v_err_on_path_max": 209.88602702256182,
+   "v_err_on_path_wmean": 8.53618088145672,
+   "v_err_off_path_max": 217.7058051838403,
+   "on_path_states": 112
+  }
+ },
+ {
+  "seed": 19,
+  "delta": 232.2232088859204,
+  "eps_stage": 2.229994862621993,
+  "entries_never_updated_on_path_frac": 0.14930693069306933,
+  "entries_never_updated_all_frac": 0.47286666666666666,
+  "delta_updated_on_path": 232.2232088859204,
+  "delta_onpolicy_wmean": 1.2884760478709871,
+  "bound": 9333.528252689248,
+  "sigma": {
+   "V_start": [
+    227.13881118773125,
+    27.302602236163686
+   ],
+   "value_gini_start": 0.39269591821250405,
+   "exploit_start": [
+    0.1657969918720994,
+    3.014849224167513
+   ],
+   "exploit_start_rel": [
+    0.0007299368655014552,
+    0.11042351194547279
+   ],
+   "exploit_any_state": [
+    209.4711554299075,
+    189.75948727409897
+   ],
+   "v_err_on_path_max": 106.7849552140494,
+   "v_err_on_path_wmean": 0.13879399072255796,
+   "v_err_off_path_max": 231.78562942119774,
+   "on_path_states": 29
+  },
+  "pi_eps": {
+   "V_start": [
+    219.24307966678415,
+    26.455735213743655
+   ],
+   "value_gini_start": 0.3923245306388316,
+   "exploit_start": [
+    0.6595007283242751,
+    21.55655862991517
+   ],
+   "exploit_start_rel": [
+    0.003008080023901393,
+    0.8148160864082363
+   ],
+   "exploit_any_state": [
+    174.18675513170666,
+    169.4357815189311
+   ],
+   "v_err_on_path_max": 215.79199416903325,
+   "v_err_on_path_wmean": 8.632732739363483,
+   "v_err_off_path_max": 221.3435174086372,
+   "on_path_states": 101
+  }
+ }
+]
